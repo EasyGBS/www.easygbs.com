@@ -1,0 +1,21 @@
+[
+  {
+    "name": "EasyRTMPLive",
+    "platform": "Windows/Linux/ARM",
+    "version": "0.0.10",
+    "description": "EasyRTMPLive. 流媒体接入软件网关，即软件编码器，能够将各种协议和格式的视频流接入并以RTMP协议发布， 适用于各种安防、互联网、工业视频的互联网直播应用场景",
+    "author": "TSINGSEE",
+    "icon": "https://easy-1256405210.cos.ap-nanjing.myqcloud.com/easygbs/extension/easyrtmplive/icon.ico",
+    "urls": [
+      {
+        "url": "https://easy-1256405210.cos.ap-nanjing.myqcloud.com/easygbs/extension/easyrtmplive/easyrtmplive-windows-amd64-v0.0.10-7666904-251128.zip",
+        "platform": "Windows"
+      },
+      {
+        "url": "https://easy-1256405210.cos.ap-nanjing.myqcloud.com/easygbs/extension/easyrtmplive/easyrtmplive-linux-amd64-v0.0.10-7666904-251128.zip",
+        "platform": "Linux"
+      }
+    ],
+    "keywords": ["RTMP","推流", "直播"]
+  }
+]

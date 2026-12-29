@@ -1,0 +1,44 @@
+[
+  {
+    "title": "EasyGBS 前端源码",
+    "describe": "采用React + umijs，方便用户基于前端源码二次开发。",
+    "price": 30000,
+    "img": "https://gw.alicdn.com/imgextra/i3/104501934/O1CN01vpcOck1Q9p2l9gGIt_!!104501934.jpg",
+    "href": "https://item.taobao.com/item.htm?id=919117006596&spm=a213gs.v2success.0.0.174c4831qNMrH2"
+  },
+  {
+    "title": "EasyGBD SDK源码",
+    "describe": "EasyGBD底层库核心源代码，包含整个GB/T28181设备端全流程。",
+    "price": 60000,
+    "img": "https://img.alicdn.com/imgextra/i3/104501934/O1CN01Q19DD21Q9p2nRRvxc_!!104501934.jpg_.webp",
+    "href": "https://item.taobao.com/item.htm?id=919752053668&spm=a21xtw.29978518.0.0"
+  },
+    {
+    "title": "EasyGBS APP(Android&iOS)源码",
+    "describe": "",
+    "price": 30000,
+    "img": "https://gw.alicdn.com/imgextra/i3/104501934/O1CN01ZeArYN1Q9p2speOVe_!!104501934.jpg",
+    "href": "https://item.taobao.com/item.htm?id=922424036825&spm=a21xtw.29978518.0.0"
+  },
+   {
+    "title": "EasyGBS小程序源码",
+    "describe": "使用Uniapp，方便用户基于前端源码二次开发。",
+    "price": 30000,
+    "img": "https://gw.alicdn.com/imgextra/i4/104501934/O1CN016jt4CZ1Q9p2spQ1ZZ_!!104501934.jpg",
+    "href": "https://item.taobao.com/item.htm?id=922443312081&spm=a21xtw.29978518.0.0"
+  },
+  {
+    "title": "GB28181/RTMP摄像机(枪机)",
+    "describe": "海康威视生产，支持GB28181协议、支持RTMP推流协议，完美配套EasyGBS服务器。",
+    "price": 399,
+    "img": "https://gw.alicdn.com/imgextra/i3/104501934/O1CN01Pm0w2D1Q9p2muBgNO_!!104501934.jpg",
+    "href": "https://item.taobao.com/item.htm?id=920201240013&sku_properties=210214308%3A475450200&spm=a213gs.v2success.0.0.38a64831HpxuHr"
+  },
+  {
+    "title": "GB28181/RTMP摄像机(半球)",
+    "describe": "海康威视生产，支持GB28181协议、支持RTMP推流协议，完美配套EasyGBS服务器。",
+    "price": 399,
+    "img": "https://img.alicdn.com/imgextra/i3/104501934/O1CN01Vs8GGb1Q9p2gizKuW_!!104501934.jpg_.webp",
+    "href": "https://item.taobao.com/item.htm?id=919745657122&sku_properties=122216991%3A5432868%3B210214308%3A475450200&spm=a213gs.v2success.0.0.3da04831NtVPIj"
+  }
+]

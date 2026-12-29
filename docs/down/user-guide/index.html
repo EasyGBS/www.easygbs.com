@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-down/使用手册" data-has-hydrated="false">
+<head>
+<script>
+(function(){
+var F="file:"===location.protocol,P="../../../",R="/docs/down/user-guide";
+window.__EASYGB_IMG__=F?P+"img/":"/img/";
+if(!F)return;
+if(R&&R!=="/"&&location.hash!=="#"+R){location.replace("#"+R);}
+var orig=window.fetch,p=null;
+function fix(o){if(Array.isArray(o)){for(var i=0;i<o.length;i++)o[i]=fix(o[i]);return o}if(o&&typeof o=="object"){for(var k in o)o[k]=fix(o[k]);return o}if(typeof o=="string"&&/^\/(img|assets)\//.test(o))return P+o.slice(1);return o}
+function load(){return p||(p=new Promise(function(res,rej){var s=document.createElement("script");s.src=P+"public/data.js";s.onload=function(){res(window.__EASYGB_DATA__||{})};s.onerror=function(){rej(new Error("data"))};document.head.appendChild(s)}))}
+window.fetch=function(i,init){var u=String(i&&i.url!==undefined?i.url:i),m=u.match(/\/public\/([A-Za-z0-9_.\-]+\.json)/);if(m)return load().then(function(d){if(!Object.prototype.hasOwnProperty.call(d,m[1]))throw new Error(m[1]);var v=fix(d[m[1]]);return new Response(JSON.stringify(v),{status:200,headers:{"Content-Type":"application/json"}})});return orig.apply(this,arguments)};
+})();
+</script>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.5.2">
+<title data-rh="true">使用手册 | EasyGBS</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://your-docusaurus-site.example.com/docs/down/user-guide"><meta data-rh="true" property="og:locale" content="zh_Hans"><meta data-rh="true" name="docusaurus_locale" content="zh-Hans"><meta data-rh="true" name="docsearch:language" content="zh-Hans"><meta data-rh="true" name="keywords" content="EasyGBS,GB28181平台软件,GB28181系统,GB28181-2016平台,GB28181-2022平台,GB28181设备端"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="使用手册 | EasyGBS"><meta data-rh="true" name="description" content="1. 使用手册"><meta data-rh="true" property="og:description" content="1. 使用手册"><link data-rh="true" rel="icon" href="../../../favicon.ico"><link data-rh="true" rel="canonical" href="https://your-docusaurus-site.example.com/docs/down/user-guide"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/docs/down/user-guide" hreflang="zh-Hans"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/docs/down/user-guide" hreflang="x-default"><script src="https://hm.baidu.com/hm.js?394c3facc8430bb5244f8210fe86ff41" async></script><link rel="stylesheet" href="../../../assets/css/styles.2b5b8616.css">
+<script src="../../../assets/js/runtime~main.fc9901a6.js" defer="defer"></script>
+<script src="../../../assets/js/main.491fb7fd.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<script>!function(){function t(t){document.documentElement.setAttribute("data-theme",t)}var e=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();t(null!==e?e:"light")}(),function(){try{const n=new URLSearchParams(window.location.search).entries();for(var[t,e]of n)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="跳到主要内容"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">跳到主要内容</a></div><nav aria-label="主导航" class="navbar navbar--fixed-top"><div class="navbar__inner"><div class="navbar__items"><button aria-label="切换导航栏" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/"><b class="navbar__title text--truncate">EasyGBS</b></a><a class="navbar__item navbar__link" href="/">首页</a><a class="navbar__item navbar__link" target="_self" href="/algorithm">算法仓</a><a class="navbar__item navbar__link" target="_self" href="/hashrate">算力设备</a><a class="navbar__item navbar__link" target="_self" href="/card">流量卡</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/docs/down/EasyGBS">软件下载</a><a class="navbar__item navbar__link" target="_self" href="/#footer">联系我们</a></div><div class="navbar__items navbar__items--right"><a href="https://www.tsingsee.com/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link navbar-item-custom" style="color:#1a73e8"><img src="../../../img/tsingsee.png" alt="青犀" style="height: 14px; width: auto; display: flex; align-items: center"></a><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="回到顶部" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="文档侧边栏" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/down/EasyGBS">EasyGBS下载</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/docs/down/user-guide">使用手册</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/down/docker-deployment">Docker部署教程</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/down/api-docs">API文档</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/down/gb28181-protocol">GB28181协议文档</a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="页面路径"><ul class="breadcrumbs" itemscope="" itemtype="https://schema.org/BreadcrumbList"><li class="breadcrumbs__item"><a aria-label="主页面" class="breadcrumbs__link" href="/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem" class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link" itemprop="name">使用手册</span><meta itemprop="position" content="1"></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">本页总览</button></div><div class="theme-doc-markdown markdown"><header><h1>使用手册</h1></header><h2 class="anchor anchorWithStickyNavbar_LWe7" id="1-使用手册">1. 使用手册<a href="#1-使用手册" class="hash-link" aria-label="1. 使用手册的直接链接" title="1. 使用手册的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="11-运行环境">1.1 运行环境<a href="#11-运行环境" class="hash-link" aria-label="1.1 运行环境的直接链接" title="1.1 运行环境的直接链接">​</a></h3>
+<p>服务器支持 64 位 X86 架构和 Arm 架构：Windows11 、Linux（CentOS 7.x/8.x 或 Ubuntu 22.04）、Docker 等。</p>
+<table><thead><tr><th>通道数</th><th>推荐配置</th><th>理论带宽</th></tr></thead><tbody><tr><td>50</td><td>2 核 4G 内存</td><td>100M</td></tr><tr><td>100</td><td>4 核 8G 内存</td><td>200M</td></tr><tr><td>200</td><td>8 核 12G 内存</td><td>400M</td></tr><tr><td>500</td><td>8 核 16G 内存</td><td>1000M</td></tr><tr><td>1000</td><td>8 核 32G 内存</td><td>2000M</td></tr><tr><td>2000</td><td>请联系我们咨询</td><td>请联系我们咨询</td></tr></tbody></table>
+<p><strong>※备注</strong>：数据以接入的视频分辨率为 720P 的 H264、2Mbps 码率计算</p>
+<h5 class="anchor anchorWithStickyNavbar_LWe7" id="录像配置"><strong>录像配置</strong><a href="#录像配置" class="hash-link" aria-label="录像配置的直接链接" title="录像配置的直接链接">​</a></h5>
+<table><thead><tr><th>并发通道数</th><th>CPU(2.5GHz)</th><th>理论带宽要求 (上行)</th><th>7 天存储 (2Mbps)</th><th>30 天存储 (2Mbps)</th></tr></thead><tbody><tr><td>16 通道</td><td>2 核 4G</td><td>32Mbps</td><td>2.32T</td><td>9.89T</td></tr><tr><td>32 通道</td><td>4 核 4G</td><td>64Mbps</td><td>4.62T</td><td>19.78T</td></tr><tr><td>64 通道</td><td>4 核 8G</td><td>128Mbps</td><td>9.23T</td><td>39.56T</td></tr><tr><td>128 通道</td><td>8 核 8G</td><td>256Mbps</td><td>18.46T</td><td>79.11T</td></tr><tr><td>256 通道</td><td>8 核 16G</td><td>512Mbps</td><td>36.92T</td><td>158.21T</td></tr><tr><td>512 通道</td><td>16 核 32G</td><td>1000Mbps</td><td>72.10T</td><td>316.41T</td></tr></tbody></table>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="12-端口信息">1.2 端口信息<a href="#12-端口信息" class="hash-link" aria-label="1.2 端口信息的直接链接" title="1.2 端口信息的直接链接">​</a></h3>
+<p>服务器配置开放以下默认端口，方便外部访问：</p>
+<table><thead><tr><th>端口说明</th><th>端口号</th><th>端口协议</th></tr></thead><tbody><tr><td>后台管理页面 HTTP 访问地址</td><td>10000(http)</td><td>TCP</td></tr><tr><td>WebRTC 拉流地址</td><td>24888</td><td>TCP/UDP</td></tr><tr><td>HLS/FLV HTTP 拉流地址</td><td>28080(http) / 24433(https)</td><td>TCP</td></tr><tr><td>RTSP 拉流地址</td><td>25544</td><td>TCP</td></tr><tr><td>RTMP 拉流地址</td><td>21935</td><td>TCP</td></tr><tr><td>GB28181 SIP 端口</td><td>15060，30000-30500</td><td>TCP/UDP</td></tr></tbody></table>
+<p>以上端口都可以通过配置文件修改。</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="13-api接口文档">1.3 API接口文档<a href="#13-api接口文档" class="hash-link" aria-label="1.3 API接口文档的直接链接" title="1.3 API接口文档的直接链接">​</a></h3>
+<a href="https://apifox.com/apidoc/shared/d1358d43-e634-41fa-a878-6a27d9289a1e?pwd=1123" target="_blank">API接口文档</a>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="2-软件安装">2. 软件安装<a href="#2-软件安装" class="hash-link" aria-label="2. 软件安装的直接链接" title="2. 软件安装的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="21-下载安装">2.1 下载安装<a href="#21-下载安装" class="hash-link" aria-label="2.1 下载安装的直接链接" title="2.1 下载安装的直接链接">​</a></h3>
+<p>下载安装包并解压，<strong>安装路径不可含中文！</strong></p>
+<ul>
+<li>
+<p>Linux 版本
+安装：以管理员权限执行<code>./install.sh</code>，启动服务
+停止：以管理员权限执行<code>./uninstall.sh</code>，停止服务</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140521094" src="../../../assets/images/image-20250711140521094-5269128181c17740eed7c6ac34b9d728.png" width="865" height="339" class="img_ev3q"></p>
+</li>
+<li>
+<p>Windows 版本
+安装：右键点击以管理员权限执行<code>./install.bat</code>，启动服务
+停止：右键点击以管理员权限执行<code>./uninstall.bat</code>，停止服务</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140545338" src="../../../assets/images/image-20250711140545338-33e9b75cfb97a4bd87719b1f0b250d12.png" width="865" height="283" class="img_ev3q"></p>
+</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="3-内置文件说明">3. 内置文件说明<a href="#3-内置文件说明" class="hash-link" aria-label="3. 内置文件说明的直接链接" title="3. 内置文件说明的直接链接">​</a></h2>
+<p>初始文件：</p>
+<ul>
+<li><code>configs</code>包含配置文件、https 证书、数据库文件等</li>
+<li><code>logs</code>记录系统日志、信令日志等</li>
+<li><code>install.bat/uninstall.bat</code> 以服务方式启动 / 停止（支持自启动）</li>
+<li><code>easygbs.exe</code> 可执行程序（不建议此方式运行）</li>
+<li><code>easygbs.com</code> 升级包（不建议此方式运行）</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="4-用户登录">4. 用户登录<a href="#4-用户登录" class="hash-link" aria-label="4. 用户登录的直接链接" title="4. 用户登录的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="41-访问登录">4.1 访问登录<a href="#41-访问登录" class="hash-link" aria-label="4.1 访问登录的直接链接" title="4.1 访问登录的直接链接">​</a></h3>
+<p>启动服务后，在浏览器中打开登录页面<code>http://ip:port</code>（如：<code>http://127.0.0.1:10000</code>，IP 和 Port 应根据实际部署环境填写）。</p>
+<p>默认初始的账号和密码为<code>admin/admin</code>，登录后会要求用户修改账号和密码，以确保账号安全。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140604422" src="../../../assets/images/image-20250711140604422-c55ec24ece80d3f52b3a39535f424fc6.png" width="865" height="444" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="42-网络选择">4.2 网络选择<a href="#42-网络选择" class="hash-link" aria-label="4.2 网络选择的直接链接" title="4.2 网络选择的直接链接">​</a></h3>
+<p>用户登录之后会弹出 &quot;选择网络环境&quot;，这里有 &quot;局域网&quot; 和 &quot;互联网&quot; 两个选择，用户可根据需求选择。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140639445" src="../../../assets/images/image-20250711140639445-030a7b96aa4193f95813213d0058eed8.png" width="864" height="432" class="img_ev3q"></p>
+<p>局域网：显示局域网地址及系统状态信息</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140645708" src="../../../assets/images/image-20250711140645708-b4844157e7819269d9198095e0c09924.png" width="864" height="432" class="img_ev3q"></p>
+<p>互联网：显示互联网地址、开放端口信息及系统状态信息</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140657080" src="../../../assets/images/image-20250711140657080-792d7f0aa59ab061a7b52757f588ff0f.png" width="864" height="432" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140700695" src="../../../assets/images/image-20250711140700695-2f52c5ebc594332c04eab10e0bf04029.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="43-密码修改">4.3 密码修改<a href="#43-密码修改" class="hash-link" aria-label="4.3 密码修改的直接链接" title="4.3 密码修改的直接链接">​</a></h3>
+<p>选择网络之后 会要求用户修改账号和密码，以确保账号安全。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140710167" src="../../../assets/images/image-20250711140710167-9e3b7f9e74b9431872022deb102256e8.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="44-新用户名和密码登录">4.4 新用户名和密码登录<a href="#44-新用户名和密码登录" class="hash-link" aria-label="4.4 新用户名和密码登录的直接链接" title="4.4 新用户名和密码登录的直接链接">​</a></h3>
+<p>用户名和密码修改后，软件会退出，输入新的用户名和密码即可登录。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140717458" src="../../../assets/images/image-20250711140717458-cf3dae00a1a8c1760e2405ee8ef68590.png" width="865" height="444" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="5-首页概览">5. 首页概览<a href="#5-首页概览" class="hash-link" aria-label="5. 首页概览的直接链接" title="5. 首页概览的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="51-首页概览">5.1 首页概览<a href="#51-首页概览" class="hash-link" aria-label="5.1 首页概览的直接链接" title="5.1 首页概览的直接链接">​</a></h3>
+<p>首页概览分别展示通道信息、负载信息、CPU 使用、存储使用、带宽使用、内存使用等系统基本信息。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711140959978" src="../../../assets/images/image-20250711140959978-c583347eda9d3f3ed45edcb27dece497.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="52-离线数">5.2 离线数<a href="#52-离线数" class="hash-link" aria-label="5.2 离线数的直接链接" title="5.2 离线数的直接链接">​</a></h3>
+<p>在通道列表处，有【离线数】显示，展示设备离线的数量，点击【离线数】时，页面会跳转到【设备列表】并筛选出离线设备。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141006198" src="../../../assets/images/image-20250711141006198-2e4f4918f0b23cd9ba37d3bdd90d6364.png" width="810" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141010934" src="../../../assets/images/image-20250711141010934-d4e017f5ffcf862ad9b642894029d778.png" width="863" height="236" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="53-流列表">5.3 流列表<a href="#53-流列表" class="hash-link" aria-label="5.3 流列表的直接链接" title="5.3 流列表的直接链接">​</a></h3>
+<p>在通道列表处，有【流列表】显示，展示设备推流的数量，点击【流列表】时，页面会跳转到【推流列表】。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141020083" src="../../../assets/images/image-20250711141020083-83be4a7b0cf9bd4ac178664da8e4f6e1.png" width="810" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141026041" src="../../../assets/images/image-20250711141026041-267bb487be7da03f0e31672e7ba31586.png" width="865" height="189" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="6-设备列表">6. 设备列表<a href="#6-设备列表" class="hash-link" aria-label="6. 设备列表的直接链接" title="6. 设备列表的直接链接">​</a></h2>
+<p>在这里可以添加、浏览设备信息，还可以选择浏览模式，有列表和卡片两种选择。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141120835" src="../../../assets/images/image-20250711141120835-2c07d88aee31c77554f1f7330516714b.png" width="863" height="416" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="61-设备添加">6.1 设备添加<a href="#61-设备添加" class="hash-link" aria-label="6.1 设备添加的直接链接" title="6.1 设备添加的直接链接">​</a></h3>
+<p>点击 “添加” 按钮，会弹出添加选择框，设备类型有四个选项，分别是 GB28181、ONVIF、RTMP 和 PULL，可根据需求选择。</p>
+<p>这里的 GB28181 并非是在平台添加设备，而是对个别国标设备设置独立的接入密码。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141126526" src="../../../assets/images/image-20250711141126526-d94538bf21c46a0dc18cbc9f0a813503.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="62-导入设备">6.2 导入设备<a href="#62-导入设备" class="hash-link" aria-label="6.2 导入设备的直接链接" title="6.2 导入设备的直接链接">​</a></h3>
+<p>设备导入功能仅适用于 RTSP 和 ONVIF 协议接入。点击【设备导入】，在【导入设备】弹窗中下载模板，按表格内的模板描述批量编辑后上传即可。（备注：仅支持.csv 格式的文件，注意上传中请勿关闭此弹出框）</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141133556" src="../../../assets/images/image-20250711141133556-2b9b734002b664c58ed592771def7946.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="63-gb28181-设备接入">6.3 GB28181 设备接入<a href="#63-gb28181-设备接入" class="hash-link" aria-label="6.3 GB28181 设备接入的直接链接" title="6.3 GB28181 设备接入的直接链接">​</a></h3>
+<p>国标支持 3 种鉴权方式：</p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="631-不鉴权接入">6.3.1 不鉴权接入<a href="#631-不鉴权接入" class="hash-link" aria-label="6.3.1 不鉴权接入的直接链接" title="6.3.1 不鉴权接入的直接链接">​</a></h4>
+<p>根据【基础配置】-【国标配置】，若是密码为空串，则所有设备不鉴权 / 不校验密码接入。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141231552" src="../../../assets/images/image-20250711141231552-a25999133ebeb640b1894332487c2197.png" width="864" height="432" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="632-平台密码接入">6.3.2 平台密码接入<a href="#632-平台密码接入" class="hash-link" aria-label="6.3.2 平台密码接入的直接链接" title="6.3.2 平台密码接入的直接链接">​</a></h4>
+<p>根据【基础配置】-【国标配置】，若密码非空串，设备注册时填写正确密码，注册成功时，平台会自动入库。</p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="633-设备唯一密码接入">6.3.3 设备唯一密码接入<a href="#633-设备唯一密码接入" class="hash-link" aria-label="6.3.3 设备唯一密码接入的直接链接" title="6.3.3 设备唯一密码接入的直接链接">​</a></h4>
+<p>根据【基础配置】-【国标配置】，若是密码非空串，需要先手动添加设备。在【设备列表】页面，添加国标设备，设置独立密码。(参考章节6.1 【设备添加】)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="64-海康设备-gb28181-接入">6.4 海康设备 GB28181 接入<a href="#64-海康设备-gb28181-接入" class="hash-link" aria-label="6.4 海康设备 GB28181 接入的直接链接" title="6.4 海康设备 GB28181 接入的直接链接">​</a></h3>
+<p><img decoding="async" loading="lazy" alt="image-20250711141331072" src="../../../assets/images/image-20250711141331072-34a024949ce980d07dee483e384412bd.png" width="865" height="440" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="65-大华设备-gb28181-接入">6.5 大华设备 GB28181 接入<a href="#65-大华设备-gb28181-接入" class="hash-link" aria-label="6.5 大华设备 GB28181 接入的直接链接" title="6.5 大华设备 GB28181 接入的直接链接">​</a></h3>
+<p><img decoding="async" loading="lazy" alt="image-20250711141406586" src="../../../assets/images/image-20250711141406586-750d5bc66e30a1b64175a75c8ae0acaa.png" width="865" height="431" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="66-宇视设备-gb28181-接入">6.6 宇视设备 GB28181 接入<a href="#66-宇视设备-gb28181-接入" class="hash-link" aria-label="6.6 宇视设备 GB28181 接入的直接链接" title="6.6 宇视设备 GB28181 接入的直接链接">​</a></h3>
+<p><img decoding="async" loading="lazy" alt="image-20250711141413193" src="../../../assets/images/image-20250711141413193-740ea4331e109f0fd575cdcbbfe132f6.png" width="865" height="437" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="67-nvr-硬件-gb28181-接入">6.7 NVR 硬件 GB28181 接入<a href="#67-nvr-硬件-gb28181-接入" class="hash-link" aria-label="6.7 NVR 硬件 GB28181 接入的直接链接" title="6.7 NVR 硬件 GB28181 接入的直接链接">​</a></h3>
+<p><img decoding="async" loading="lazy" alt="image-20250711141420572" src="../../../assets/images/image-20250711141420572-137c537ea5dedc316f1e4e9be93c2da8.png" width="865" height="657" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="68-onvif-接入">6.8 ONVIF 接入<a href="#68-onvif-接入" class="hash-link" aria-label="6.8 ONVIF 接入的直接链接" title="6.8 ONVIF 接入的直接链接">​</a></h3>
+<p>添加设备时选择 ONVIF，点击 IP 文本框将自动展开已经搜索到的设备，配置设备 ONVIF 端口、用户名、密码即可接入（ONVIF 探测需要设备和 EasyGBS 服务器在同一网段，非同网段可以手动输入设备 IP）。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141431570" src="../../../assets/images/image-20250711141431570-64611fd852df959ee9f305a697135ec3.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="69-rtmp-推流">6.9 RTMP 推流<a href="#69-rtmp-推流" class="hash-link" aria-label="6.9 RTMP 推流的直接链接" title="6.9 RTMP 推流的直接链接">​</a></h3>
+<p>添加设备时选择 RTMP，自定义设备名称，进入通道列表，复制需要的推流地址，给到前端推流设备推流即可。</p>
+<p>添加 RTMP 设备前应在【基础配置】-【分发与录像】中启用该服务，并确保推流端口可用，默认是 TCP/21935。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141445312" src="../../../assets/images/image-20250711141445312-8c799ebc2db4fe44f827b6723e9cb140.png" width="864" height="432" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141452045" src="../../../assets/images/image-20250711141452045-2c371f4ee3ab7f5f2d110fdef176a28a.png" width="864" height="432" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141457474" src="../../../assets/images/image-20250711141457474-5ff1e00c987c63a1976e4f6538f77cdc.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="610-pull-接入">6.10 PULL 接入<a href="#610-pull-接入" class="hash-link" aria-label="6.10 PULL 接入的直接链接" title="6.10 PULL 接入的直接链接">​</a></h3>
+<p>添加设备时选择 PULL 协议，自定义设备名称，配置拉流地址（支持 RTSP 和 RTMP 拉流）。</p>
+<p>添加 RTSP 设备前应在【基础配置】-【分发与录像】中启用该服务。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141504463" src="../../../assets/images/image-20250711141504463-0f6e68dab873bf313be50e43c116cb5b.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="611-筛选功能">6.11 筛选功能<a href="#611-筛选功能" class="hash-link" aria-label="6.11 筛选功能的直接链接" title="6.11 筛选功能的直接链接">​</a></h3>
+<p>点击筛选，可选择设备状态，或依据设备类型过滤设备。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141511848" src="../../../assets/images/image-20250711141511848-b79d4cd5407676de066d0e2ae93ee61e.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="612-视图模式">6.12 视图模式<a href="#612-视图模式" class="hash-link" aria-label="6.12 视图模式的直接链接" title="6.12 视图模式的直接链接">​</a></h3>
+<p>支持以列表和卡片两种形式展示设备，默认为卡片视图：</p>
+<ul>
+<li>
+<p>6.12.1 卡片模式：以卡片形式展示设备信息</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141521980" src="../../../assets/images/image-20250711141521980-3a16261fbf204a90839af7212caaa412.png" width="864" height="432" class="img_ev3q"></p>
+</li>
+<li>
+<p>6.12.2 列表模式：以列表形式展示设备信息</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141530784" src="../../../assets/images/image-20250711141530784-011f8d9299e1ac5ff0dac94618173232.png" width="864" height="432" class="img_ev3q"></p>
+</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="613-绑定线路">6.13 绑定线路<a href="#613-绑定线路" class="hash-link" aria-label="6.13 绑定线路的直接链接" title="6.13 绑定线路的直接链接">​</a></h3>
+<p>支持直播多线路，满足内 / 外网观看视频能使用不同地址播放，线路配置详见【基础配置】-【线路配置】。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141536400" src="../../../assets/images/image-20250711141536400-650609c65d8bb1b9230ad0ea01ec8a52.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="614-通道列表">6.14 通道列表<a href="#614-通道列表" class="hash-link" aria-label="6.14 通道列表的直接链接" title="6.14 通道列表的直接链接">​</a></h3>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="6141-直播预览">6.14.1 直播预览<a href="#6141-直播预览" class="hash-link" aria-label="6.14.1 直播预览的直接链接" title="6.14.1 直播预览的直接链接">​</a></h4>
+<p>点击 “直播预览”，可以查看设备通道视频，可选择多种播放协议，或复制视频流地址，支持云台控制和语音对讲功能。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141544316" src="../../../assets/images/image-20250711141544316-823dbfb3b3f539c924e12cecd35919ea.png" width="865" height="234" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="6142-设备端录像">6.14.2 设备端录像<a href="#6142-设备端录像" class="hash-link" aria-label="6.14.2 设备端录像的直接链接" title="6.14.2 设备端录像的直接链接">​</a></h4>
+<p>点击 “设备端录像” 图标，可回看设备端的录像（仅限 GB28181 协议接入的设备），支持时间轴拖动和日期选择下载。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141650131" src="../../../assets/images/image-20250711141650131-3cfabf5b2c6e00d3c84b8825a7027232.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141657706" src="../../../assets/images/image-20250711141657706-8bf60f23ee5af68fe01dab2058779224.png" width="863" height="401" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141703400" src="../../../assets/images/image-20250711141703400-34cd55040b16201a361148ce894de02a.png" width="892" height="412" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="6143-本地录像">6.14.3 本地录像<a href="#6143-本地录像" class="hash-link" aria-label="6.14.3 本地录像的直接链接" title="6.14.3 本地录像的直接链接">​</a></h4>
+<p>点击 “本地录像” 图标，可回看存储在服务器本地的录像，支持时间轴拖动。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141744873" src="../../../assets/images/image-20250711141744873-3cfabf5b2c6e00d3c84b8825a7027232.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141754224" src="../../../assets/images/image-20250711141754224-049ed1214437d05550ee162357c7509c.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141758478" src="../../../assets/images/image-20250711141758478-18fbb593f337c445f83def53e90ccd1b.png" width="865" height="392" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="6144-视频诊断">6.14.4 视频诊断<a href="#6144-视频诊断" class="hash-link" aria-label="6.14.4 视频诊断的直接链接" title="6.14.4 视频诊断的直接链接">​</a></h4>
+<p>点击 “视频诊断” 图标，可查看当前视频流信息（设备状态监测、心跳、SIP 报文分析等）。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141802448" src="../../../assets/images/image-20250711141802448-c44b533b260a808d8ab80866bf82a628.png" width="865" height="247" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141806895" src="../../../assets/images/image-20250711141806895-8a26490b2577e93f00d9f518adde1aad.png" width="865" height="392" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="6145-直播共享">6.14.5 直播共享<a href="#6145-直播共享" class="hash-link" aria-label="6.14.5 直播共享的直接链接" title="6.14.5 直播共享的直接链接">​</a></h4>
+<p>提供便捷的播放地址分享功能（WebRTC、HTTP-FLV、WS-FLV、HLS、RTSP、RTMP），用户可以一键复制播放地址。</p>
+<p><strong>一键复制播放地址</strong>：用户可以快速复制视频流的播放地址，用于分享或嵌入到其他应用中。</p>
+<p><strong>iframe地址嵌入</strong>：支持将视频流嵌入到网页中，通过iframe代码实现无缝集成。</p>
+<p><strong>开启拉流鉴权后，还可以设置直播分享的有效时间。</strong></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141813257" src="../../../assets/images/image-20250711141813257-321759b1521a564faa6e2ec1ce44a3d8.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141820546" src="../../../assets/images/image-20250711141820546-6bc3b7e913b57b426ab497e81a32f5f7.png" width="865" height="392" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="6146-流日志">6.14.6 流日志<a href="#6146-流日志" class="hash-link" aria-label="6.14.6 流日志的直接链接" title="6.14.6 流日志的直接链接">​</a></h4>
+<p>设备日志展示的是设备添加等信息</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141826692" src="../../../assets/images/image-20250711141826692-eb4bc3a2a72ad6bb3bf2e706e564ebe6.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141936511" src="../../../assets/images/image-20250711141936511-1b441238c3b23f9ef5b644028036bfba.png" width="865" height="392" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="6147-快照大图显示">6.14.7 快照大图显示<a href="#6147-快照大图显示" class="hash-link" aria-label="6.14.7 快照大图显示的直接链接" title="6.14.7 快照大图显示的直接链接">​</a></h4>
+<p>可观看或刷新视频快照。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141943321" src="../../../assets/images/image-20250711141943321-381fb9b6b48a267a75476d6b1e24e1bd.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711141947840" src="../../../assets/images/image-20250711141947840-e1efef3540c70f098c570bb45b9d613d.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="615-状态日志">6.15 状态日志<a href="#615-状态日志" class="hash-link" aria-label="6.15 状态日志的直接链接" title="6.15 状态日志的直接链接">​</a></h3>
+<p>允许用户随时查看设备的详细状态信息。系统会实时记录设备的运行状态、操作记录等关键数据，以清晰的时间戳日志形式呈现，便于故障排查和设备维护。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142117261" src="../../../assets/images/image-20250711142117261-0080f8cf7b4c1363572c31df497234f0.png" width="865" height="235" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142123609" src="../../../assets/images/image-20250711142123609-0bc26a306ff3d4d80cf733897d54997c.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="616-订阅项目">6.16 订阅项目<a href="#616-订阅项目" class="hash-link" aria-label="6.16 订阅项目的直接链接" title="6.16 订阅项目的直接链接">​</a></h3>
+<p>可以选择目录订阅，目录订阅包含目录订阅、报警订阅和位置订阅。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142131448" src="../../../assets/images/image-20250711142131448-8c8ac9cc3c5c1d902bbf4aa3607a485c.png" width="865" height="229" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142135143" src="../../../assets/images/image-20250711142135143-6c12b593de1436eded43dff2c008cf20.png" width="865" height="274" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="617-设备诊断">6.17 设备诊断<a href="#617-设备诊断" class="hash-link" aria-label="6.17 设备诊断的直接链接" title="6.17 设备诊断的直接链接">​</a></h3>
+<p>展示设备状态和 SIP 报文等信息，包括设备状态、注册时间、注册历史、心跳历史、心跳间隔时间及 SIP 报文分析等。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142141197" src="../../../assets/images/image-20250711142141197-7d17be7b3be9443bbcbb9735ecaa6808.png" width="865" height="250" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142144264" src="../../../assets/images/image-20250711142144264-b319d77d4d7513cd1be620dafc9fdf98.png" width="851" height="333" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="618-国标传输协议">6.18 国标传输协议<a href="#618-国标传输协议" class="hash-link" aria-label="6.18 国标传输协议的直接链接" title="6.18 国标传输协议的直接链接">​</a></h3>
+<p>在这里可以选择 UDP、TCP 被动或 TCP 主动传输协议。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142149399" src="../../../assets/images/image-20250711142149399-33e6b1a94490fa735579820cb3ed92b5.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="7-视频调阅">7. 视频调阅<a href="#7-视频调阅" class="hash-link" aria-label="7. 视频调阅的直接链接" title="7. 视频调阅的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="71-设备树">7.1 设备树<a href="#71-设备树" class="hash-link" aria-label="7.1 设备树的直接链接" title="7.1 设备树的直接链接">​</a></h3>
+<p>设备树展示已添加的设备通道信息。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142154113" src="../../../assets/images/image-20250711142154113-55ab27bab414621c9e0ca00df9ed9a64.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="72-分屏模式">7.2 分屏模式<a href="#72-分屏模式" class="hash-link" aria-label="7.2 分屏模式的直接链接" title="7.2 分屏模式的直接链接">​</a></h3>
+<p>分屏模式可以单屏、四分屏、九分屏、十六分屏或全屏等画面显示方式，还可以选择一键清屏或保存为预设。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142201068" src="../../../assets/images/image-20250711142201068-2a9fd5cba6e30499762068122507bd64.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142206940" src="../../../assets/images/image-20250711142206940-cda1f86d445172e883f248062b165563.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="73-一键清屏功能">7.3 一键清屏功能<a href="#73-一键清屏功能" class="hash-link" aria-label="7.3 一键清屏功能的直接链接" title="7.3 一键清屏功能的直接链接">​</a></h3>
+<p>当用户需要专注于其他的监控画面时，点击可快速清除当前所有的分屏画面，让屏幕变得简洁干净。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142223465" src="../../../assets/images/image-20250711142223465-0200c6f05880993a5c59f7e34afec0bd.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="74-预设功能">7.4 预设功能<a href="#74-预设功能" class="hash-link" aria-label="7.4 预设功能的直接链接" title="7.4 预设功能的直接链接">​</a></h3>
+<p>用户可根据自己的特定需求，对平台视频调阅功能设置特定的监控画面布局，并将这些设置保存为预设方案。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142229210" src="../../../assets/images/image-20250711142229210-77d5b22b4f5dbf35d9a7cbb2c07302a9.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="75-分组">7.5 分组<a href="#75-分组" class="hash-link" aria-label="7.5 分组的直接链接" title="7.5 分组的直接链接">​</a></h3>
+<p>可以点击创建分组、管理通道和共享分组等选项，还可以实现分组上墙。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142353895" src="../../../assets/images/image-20250711142353895-36b3bd8c47f5e6037d05d8d3814e6c52.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142306758" src="../../../assets/images/image-20250711142306758-4e57dd8ada780bf23136a5f72794246b.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142312052" src="../../../assets/images/image-20250711142312052-59a21780c8be5f471fc6e82b28af7b21.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142316585" src="../../../assets/images/image-20250711142316585-eda305d7f029b20cbeab882ebcb63df2.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142409680" src="../../../assets/images/image-20250711142409680-a5cc850de40cf27120662c8f16b134ec.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142414108" src="../../../assets/images/image-20250711142414108-7c2da54ac29788ed6320ba2c2e5dbdc0.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="76-云台控制">7.6 云台控制<a href="#76-云台控制" class="hash-link" aria-label="7.6 云台控制的直接链接" title="7.6 云台控制的直接链接">​</a></h3>
+<p>在通道的直播预览中，还可以控制云台，可实现8个方向的控制、变倍、变焦、光圈调节以及转动速度的设置。此外，还支持预置位的跳转和设置。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142425172" src="../../../assets/images/image-20250711142425172-71f3c89ccebf318f0d984b15f4a75c06.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142440964" src="../../../assets/images/image-20250711142440964-91f5b447cbb1eead99c213b674768852.png" width="865" height="392" class="img_ev3q"></p>
+<p><strong>在视频调阅界面，播放通道视频时，也支持云台控制，如下图所示：</strong></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142455975" src="../../../assets/images/image-20250711142455975-946442f408d1d761ea642a12e93cf31c.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="8-录像回放">8. 录像回放<a href="#8-录像回放" class="hash-link" aria-label="8. 录像回放的直接链接" title="8. 录像回放的直接链接">​</a></h2>
+<p>这里展示录像列表。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142509674" src="../../../assets/images/image-20250711142509674-6daf35f853c743ef549d42c098683e0d.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="81-录像计划">8.1 录像计划<a href="#81-录像计划" class="hash-link" aria-label="8.1 录像计划的直接链接" title="8.1 录像计划的直接链接">​</a></h3>
+<p>进入录像计划可以修改通道的录像类型（全录制 / 移动侦测）、计划模板。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142514424" src="../../../assets/images/image-20250711142514424-3bbae1e1d40dd40eb2c68543d013743b.png" width="864" height="432" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="82-计划模板">8.2 计划模板<a href="#82-计划模板" class="hash-link" aria-label="8.2 计划模板的直接链接" title="8.2 计划模板的直接链接">​</a></h2>
+<p>可在录像计划中跳转至计划模板配置页面，配置方法详见 15.7。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142520031" src="../../../assets/images/image-20250711142520031-1a286053dace24201f8b66522a99e96d.png" width="865" height="216" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="9-报警查询">9. 报警查询<a href="#9-报警查询" class="hash-link" aria-label="9. 报警查询的直接链接" title="9. 报警查询的直接链接">​</a></h2>
+<p>报警查询展示来自设备端（GB28181 协议接入）的报警以及来自 AI 智能分析的告警。通道报警信息可通过设备 ID、报警级别、报警方式和时间段来查询。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142527068" src="../../../assets/images/image-20250711142527068-4e35191b150b16afda807153f5d677d2.png" width="865" height="241" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="91-添加报警预案">9.1 添加报警预案<a href="#91-添加报警预案" class="hash-link" aria-label="9.1 添加报警预案的直接链接" title="9.1 添加报警预案的直接链接">​</a></h3>
+<p>可以根据需要添加报警预案。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142552842" src="../../../assets/images/image-20250711142552842-4e35191b150b16afda807153f5d677d2.png" width="865" height="241" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="911-添加预案">9.1.1 添加预案<a href="#911-添加预案" class="hash-link" aria-label="9.1.1 添加预案的直接链接" title="9.1.1 添加预案的直接链接">​</a></h4>
+<p>点击“添加预案”按钮，填完预案名称、报警级别、报警方式、入侵时间类型等信息后，点击确认。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142621682" src="../../../assets/images/image-20250711142621682-11fa5e26e3105721faeea463f81152ed.png" width="865" height="392" class="img_ev3q"></p>
+<ul>
+<li>可选报警级别（一级警情、二级警情、三级警情、四级警情）；</li>
+<li>可选报警方式（电话报警、设备报警、短信报警、GPS 报警、视频报警、设备故障报警、其他报警）；</li>
+<li>可选报警类型（可选报警类型（视频丢失报警、设备防拆报警、存储设备磁盘满报警、设备高温报警、设备低温报警、人工视频报警、运动目标检测报警、遗留物检测报警、物体移除检测报警、绊线检测报警、入侵检测报警、逆行检测报警、徘徊检测报警、流量统计报警、密度检测报警、视频异常检测报警、快速移动报警、存储设备磁盘故障报警、存储设备风扇故障报警）;</li>
+<li>可选事件类型（进入区域、离开区域）；支持预案名称检索；支持关联多通道。</li>
+</ul>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="912-关联通道">9.1.2 关联通道<a href="#912-关联通道" class="hash-link" aria-label="9.1.2 关联通道的直接链接" title="9.1.2 关联通道的直接链接">​</a></h4>
+<p>报警预案创建后，需要关联通道，如下：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142638974" src="../../../assets/images/image-20250711142638974-88b8150024b412e6d2b73e5ec1106b08.png" width="865" height="218" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142738397" src="../../../assets/images/image-20250711142738397-f18f5fb1589b47f517f3f9c3503fb3df.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="92-筛选">9.2 筛选<a href="#92-筛选" class="hash-link" aria-label="9.2 筛选的直接链接" title="9.2 筛选的直接链接">​</a></h3>
+<p>可以根据时间、报警级别或报警类型筛选需要  的内容。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142743696" src="../../../assets/images/image-20250711142743696-cf62cb6f95788a5b4da14431c3ff57ec.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="10-分析告警">10. 分析告警<a href="#10-分析告警" class="hash-link" aria-label="10. 分析告警的直接链接" title="10. 分析告警的直接链接">​</a></h2>
+<p>这里可以查看所有设备的AI告警信息，支持按时间维度、设备ID、类型等关键词模糊搜索。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142750305" src="../../../assets/images/image-20250711142750305-add1c284892ab286d65eecf5bd93172e.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142803888" src="../../../assets/images/image-20250711142803888-689c41b6832ba285b0012c3ab41973bb.png" width="865" height="392" class="img_ev3q"></p>
+<p>点击可预览大图：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142814838" src="../../../assets/images/image-20250711142814838-e9ac85c2431c435e5992eb1d17e13286.png" width="865" height="392" class="img_ev3q"></p>
+<p>支持单个、批量删除告警：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142830902" src="../../../assets/images/image-20250711142830902-410828ca232d0e3a773d1340e71ba0b4.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="11-功能搜索">11. 功能搜索<a href="#11-功能搜索" class="hash-link" aria-label="11. 功能搜索的直接链接" title="11. 功能搜索的直接链接">​</a></h2>
+<p>平台内置了 “功能搜索” 功能，用户只需输入与目标功能相关的关键词（如功能名称），系统将自动匹配并展示所有匹配的结果，帮助用户快速定位所需功能模块。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142836704" src="../../../assets/images/image-20250711142836704-2f5d7724cfee39648e3bf9a930cb7c69.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142842781" src="../../../assets/images/image-20250711142842781-c6711ba12cc208f89b3e210e3550d2e5.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="12-插件管理">12. 插件管理<a href="#12-插件管理" class="hash-link" aria-label="12. 插件管理的直接链接" title="12. 插件管理的直接链接">​</a></h2>
+<p>基于 AI 智能分析软件及边缘计算智能硬件开发的插件，用户仅需在 EasyGBS 平台完成插件配置，包括算法参数设定、关联设备通道等操作，即可一键启用算法识别程序。</p>
+<p>目前增加了 LiteAIServer、TSINGSEE-AIBox-v4 服务，后续将持续增加其他插件服务。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711142848229" src="../../../assets/images/image-20250711142848229-810dd855c6126aac63ea9ed6ae3840fb.png" width="865" height="392" class="img_ev3q"></p>
+<p>**LiteAIServer：**基于AI算法平台（AIServer）所开发的插件，其内置了特定算法功能，待完成相关配置后，开启相应的算法识别程序，即可选择通道视频监控并实现智能分析及自动告警。</p>
+<p>目前内置行人入侵检测、烟火检测、工程车检测、玩手机打电话检测、厨帽检测、抽烟检测、车辆检测、未戴安全帽检测、裸土检测、扬尘检测、固废检测、物料状态变化检测、工业排污检测、老鼠检测、不戴口罩检测等。</p>
+<p>**TSINGSEE-AIBox-v4：**基于前沿的智能视频分析设备——AI智能分析网关V4，融合了先进的人工智能与边缘计算技术，可对人、车、物、行为等进行实时检测分析，覆盖工厂、工地、校园、社区、消防等多场景智能监管需求。目前包含算法：</p>
+<p>区域人数统计、客流统计、区域人数异常、区域人数不足、区域人数超员、区域入侵、越界检测、周界入侵、区域徘徊检测  ；</p>
+<p>吸烟检测、打手机检测、玩手机检测、离岗检测、睡岗检测、摔倒检测；</p>
+<p>口罩检测、安全帽检测、反光衣检测、工服检测；</p>
+<p>车辆违停检测、电瓶车检测；烟火检测、室内消防逃生通道占用、消防车通道占用。</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="121-安装服务">12.1 安装服务<a href="#121-安装服务" class="hash-link" aria-label="12.1 安装服务的直接链接" title="12.1 安装服务的直接链接">​</a></h3>
+<p>点击【安装插件】即可安装所需要的插件，接下来我们以LiteAIServer为例进行演示，其他插件的添加步骤也是如此。</p>
+<p>选择需要安装的插件，点击【安装】：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143007972" src="../../../assets/images/image-20250711143007972-569d38bdf8aa76ce4fbf7f4bf7d755b1.png" width="865" height="392" class="img_ev3q"></p>
+<p>参数均为默认，无需填写，直接点击【保存】即可。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143022651" src="../../../assets/images/image-20250711143022651-fce49f59ce2df2ac4b414b190b90f848.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="122-配置服务">12.2 配置服务<a href="#122-配置服务" class="hash-link" aria-label="12.2 配置服务的直接链接" title="12.2 配置服务的直接链接">​</a></h3>
+<p>安装后点击【编辑】-【添加服务】：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143036192" src="../../../assets/images/image-20250711143036192-e97f1ac14d7238ab241be67192c40270.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143041425" src="../../../assets/images/image-20250711143041425-0ba55a645b6757fa523966c4368d4d23.png" width="865" height="392" class="img_ev3q"></p>
+<p>填写服务地址（IP+端口）、用户名/密码等相关信息，选择分析方式：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143053722" src="../../../assets/images/image-20250711143053722-118f8c70e31ff1118997231bddec51ec.png" width="865" height="392" class="img_ev3q"></p>
+<p><strong>注意：LiteAIServer为内置的插件服务，无需搭配硬件；TSINGSEE-AIBox-v4插件服务则需要搭配硬件设备AI智能分析网关V4。</strong></p>
+<p>信息配置完成之后，一定要先点击【启用】，随后服务出现“运行中”即表明启动成功。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143110356" src="../../../assets/images/image-20250711143110356-52fb7cf1235791858c2eb402bddfd37c.png" width="865" height="285" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143115310" src="../../../assets/images/image-20250711143115310-18fdf653c28db02cc3ca6e0bb27feb34.png" width="865" height="285" class="img_ev3q"></p>
+<p><strong>点击“远程访问”可直接访问AIS的后台服务：</strong></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143130571" src="../../../assets/images/image-20250711143130571-8cbc170da0efb245d7875abe15c62f88.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143134844" src="../../../assets/images/image-20250711143134844-f97ddb01a5daf7905e0162c49d05b8d6.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="123-添加算法">12.3 添加算法<a href="#123-添加算法" class="hash-link" aria-label="12.3 添加算法的直接链接" title="12.3 添加算法的直接链接">​</a></h3>
+<p>在【设备列表】中选择需要添加分析任务的通道，以便绑定通道进行分析：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143145237" src="../../../assets/images/image-20250711143145237-adff9e50f1516f82d0e8df846f3eb5b9.png" width="865" height="392" class="img_ev3q"></p>
+<p>点击【添加】，填写任务名称、选择插件、选择插件服务、分析类型（流分析、关键帧分析），并点击【启用】：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143159283" src="../../../assets/images/image-20250711143159283-290910f37ac0c78bdaf62310b2f33a80.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143207158" src="../../../assets/images/image-20250711143207158-2bfa236ead7680788cb4aeddf309d4d1.png" width="865" height="392" class="img_ev3q"></p>
+<p>保存后，点击AI分析按钮，进行算法的配置等任务。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143221385" src="../../../assets/images/image-20250711143221385-efc7cf2a18dddaa8555a6e27e218b121.png" width="865" height="392" class="img_ev3q"></p>
+<p>添加算法，填写任务名称、选择算法，可自主设置分析灵敏度、分析频率（全帧率、10 次/秒、5次/秒、1次/秒）。</p>
+<p>在左侧视频画面中绘制检测区域，双击闭合区域。完成后点击【保存】即可。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143232260" src="../../../assets/images/image-20250711143232260-d374a9f15d1ebad254a5e7a601e460e9.png" width="865" height="389" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143239017" src="../../../assets/images/image-20250711143239017-2e7930437c4e8c9f75e7a00ea69a94b7.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143301104" src="../../../assets/images/image-20250711143301104-efc7cf2a18dddaa8555a6e27e218b121.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="124-查看告警">12.4 查看告警<a href="#124-查看告警" class="hash-link" aria-label="12.4 查看告警的直接链接" title="12.4 查看告警的直接链接">​</a></h3>
+<p>当算法检测到目标时，将触发告警抓拍，点击【告警通知】按钮可查看该通道的告警信息。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143351228" src="../../../assets/images/image-20250711143351228-f60bd9cbba65f322f4f6e3c1928882b1.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143354714" src="../../../assets/images/image-20250711143354714-dde1a7e69ad97fa6cc8eb7c73dd4e4f5.png" width="865" height="392" class="img_ev3q"></p>
+<p>点击导航【报警查询】-【分析告警】可查看平台所有通道的AI告警信息，支持按时间维度、设备ID、类型等关键词模糊搜索。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143405061" src="../../../assets/images/image-20250711143405061-add1c284892ab286d65eecf5bd93172e.png" width="865" height="392" class="img_ev3q"></p>
+<p>支持按时间、算法模块等维度，进行精确检索，帮助用户快速定位特定条件下产生告警的详细信息。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711143413715" src="../../../assets/images/image-20250711143413715-f884d57d8207613624f2b9dfd4c4f192.png" width="865" height="392" class="img_ev3q"></p>
+<p>点击正在直播的通道，再点击侧边栏【AI告警】按钮，也能查看告警信息：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144124945" src="../../../assets/images/image-20250711144124945-7835de12105e8a36ac527a1e02769eda.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144129811" src="../../../assets/images/image-20250711144129811-a9dfeff4affe351b9b18c7dc3756cb9e.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="13-算法仓">13. 算法仓<a href="#13-算法仓" class="hash-link" aria-label="13. 算法仓的直接链接" title="13. 算法仓的直接链接">​</a></h2>
+<p>算法仓展示了近百种基于 AI 插件的丰富多元的算法，可满足智慧安监、工业生产、智慧校园、智慧交通、景区 / 园区、能源矿山、城市管理等多行业、多领域应用需求。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144139083" src="../../../assets/images/image-20250711144139083-aa4ce5ea40cd3190248b2acc16d13636.png" width="865" height="392" class="img_ev3q"></p>
+<p>可根据应用场景或插件筛选、关键字检索算法。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144210946" src="../../../assets/images/image-20250711144210946-f3badede8263ba3023dc221613163aea.png" width="865" height="336" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="14-基础配置">14. 基础配置<a href="#14-基础配置" class="hash-link" aria-label="14. 基础配置的直接链接" title="14. 基础配置的直接链接">​</a></h2>
+<p>本模块涵盖了前端配置、国标级联、录像以及回放等关键环节的基础配置信息。</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="141-基础配置">14.1 基础配置<a href="#141-基础配置" class="hash-link" aria-label="14.1 基础配置的直接链接" title="14.1 基础配置的直接链接">​</a></h3>
+<p>展示了HTTPS端口、按需拉流时间和拉流地址鉴权等信息。</p>
+<p>**HTTPS配置：**端口、证书、key文件等；</p>
+<p>**按需拉流超时配置：**根据业务需求配置拉流策略，仅在需要时拉取视频流，避免资源浪费；</p>
+<p>**拉流地址鉴权：**通过Token鉴权，确保只有授权地址才能够访问视频流，从而保障视频数据的安全性；</p>
+<p>**登录验证码：**用户登录时，是否需要填写验证码，支持开启或关闭；</p>
+<p>**第三方鉴权地址：**平台收到请求后，将 header 转发给第三方服务，根据第三方服务响应结果判断是否有权访问。</p>
+<p>**允许跨域地址：**避免出现跨域报错问题。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144256908" src="../../../assets/images/image-20250711144256908-dd5e233cc5613ccacea1574d5dc4ee83.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144308083" src="../../../assets/images/image-20250711144308083-96dcb90319e6bc935a3cf6d27cbb5af9.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="142-前端配置">14.2 前端配置<a href="#142-前端配置" class="hash-link" aria-label="14.2 前端配置的直接链接" title="14.2 前端配置的直接链接">​</a></h3>
+<p>本模块专注于前端网页 UI 基础配置。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144322324" src="../../../assets/images/image-20250711144322324-c6570f6afdcb74d8287ea10316117872.png" width="865" height="392" class="img_ev3q"></p>
+<p>**网站标题：**用于定义网页顶部标题栏显示的文本内容，支持自定义编辑，以精准呈现网站主题或名称。</p>
+<p>**播放器水印：**支持配置专属播放器水印，自主填写文本。</p>
+<p>**网站logo：**配置网站的Logo图像（支持 PNG, JPG, ICON 格式），通过上传图片，实现对网站视觉标识的个性化展示，增强品牌辨识度。</p>
+<p>**默认拉流协议：**指定前端网页默认采用的拉流协议类型，包括WebRTC、HTTP-FLV、WS-FLV，确保视频流拉取过程的稳定性和兼容性。</p>
+<p>**展示使用帮助：**开启后，在网页底部会有如下所示的技术使用帮助图标，点击可跳转至技术FAQ。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144336754" src="../../../assets/images/image-20250711144336754-7773cb3698c286f24a6b2a5574a31f07.png" width="454" height="180" class="img_ev3q"></p>
+<p>**其他设置：**支持重置初始化引导，如下：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144351353" src="../../../assets/images/image-20250711144351353-d6b5cbf1f2d8f4d80c4b1bdb85c5eea0.png" width="454" height="323" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="143-国标配置">14.3 国标配置<a href="#143-国标配置" class="hash-link" aria-label="14.3 国标配置的直接链接" title="14.3 国标配置的直接链接">​</a></h3>
+<p>用于配置平台的国标信令（GB28181）相关参数，确保平台能够与国标设备或其他国标平台进  行有效的级联和通信，包括 SIP ID、SIP 域、SIP IP 和 SIP 端口等信息。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144401099" src="../../../assets/images/image-20250711144401099-f67c22314786c63f6135b55e73d57add.png" width="865" height="392" class="img_ev3q"></p>
+<p>设备统一密码接入：若密码非空串，设备注册时填写正确密码，注册成功时，无需手动添加设备即可自动上线；若密码为空串，则所有设备不鉴权/不校验密码接入。</p>
+<p>**检查配置：**配置完成后可点击“检查配置”，系统将自动检查用户的配置是否正确。</p>
+<p>**一键复制：**一键复制平台的国标配置信息，能快捷输入到其他设备/平台中。</p>
+<p>**EasyGBD：**支持EasyGBD国标设备模拟器，通过扫码快速填入配置；使用EasyGBD测试平台国标GB/T28181功能。</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="144-分发与录像">14.4 分发与录像<a href="#144-分发与录像" class="hash-link" aria-label="14.4 分发与录像的直接链接" title="14.4 分发与录像的直接链接">​</a></h3>
+<p>用户可以灵活修改和配置流媒体相关参数，包括设备推流至主机的内网 / 公网地址、服务端口，以及流媒体负载均衡配置等。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144448234" src="../../../assets/images/image-20250711144448234-de4dffc0f7b5a2f12518ae71b2d88458.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144456520" src="../../../assets/images/image-20250711144456520-837dda73b4e38dc0d66527313db1f567.png" width="865" height="392" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="1441-分发与录像">14.4.1 分发与录像<a href="#1441-分发与录像" class="hash-link" aria-label="14.4.1 分发与录像的直接链接" title="14.4.1 分发与录像的直接链接">​</a></h4>
+<p>配置流媒体服务的端口信息，包括 HTTP/HTTPS、RTMP、RTSP、WebRTC、HLS 等，可配置最大负载数，支持自动检测。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144516811" src="../../../assets/images/image-20250711144516811-c7a10ce0d60c4b7652cfff8b28244d30.png" width="865" height="392" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="1442-录像配置">14.4.2 录像配置<a href="#1442-录像配置" class="hash-link" aria-label="14.4.2 录像配置的直接链接" title="14.4.2 录像配置的直接链接">​</a></h4>
+<p>修改录像存储类型、录像存储路径、录像保存天数、磁盘存储最大阈值、录像分片时长和录像格式的配置。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144523553" src="../../../assets/images/image-20250711144523553-44c18b754e35fa28516d7d4ee957082d.png" width="865" height="392" class="img_ev3q"></p>
+<p>**本地磁盘存储：**支持将录像文件存储在本地硬盘；</p>
+<p>**S3对象存储：**支持将录像文件上传至兼容S3协议的对象存储（如AWS S3、阿里云OSS、腾讯云COS等），实现云端存储与备份；</p>
+<p>**录像保存天数：**设置录像文件的保存时长（如7天、30天、90天等），系统会自动清理超过保存天数的录像文件，释放存储空间；</p>
+<p>**磁盘存储最大阈值：**设置本地磁盘存储的最大使用空间(%)，磁盘达到限制自动覆盖旧文件；</p>
+<p>**录像分片时长：**用户可以自定义录像分片的时长；分片时长越小，因断电等原因丢失的时长越少；分片时长越小，首播越快，但碎文件会越多(更占存储空间)；分片时长越小，播放定位更精准；S3对象存储推荐15<del>30秒分片，本地磁盘存储推荐20</del>60秒分片；</p>
+<p>**录像格式：**支持多种录像格式（如MP4、TS），用户可根据需求选择合适的格式。不同格式的录像文件可以满足不同的播放需求（如MP4 适合直接播放，TS适合流媒体传输）。</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="145-远程控制">14.5 远程控制<a href="#145-远程控制" class="hash-link" aria-label="14.5 远程控制的直接链接" title="14.5 远程控制的直接链接">​</a></h3>
+<p>远程控制功能是一种高性能的反向代理应用，支持TCP、UDP、HTTP、HTTPS等多种协议，可以将局域网服务以安全、便捷的方式通过具有互联网IP服务的中转暴露到互联网。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144607266" src="../../../assets/images/image-20250711144607266-58288afcc3484d29cf8f5cd274eef0df.png" width="865" height="250" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="146-线路配置">14.6 线路配置<a href="#146-线路配置" class="hash-link" aria-label="14.6 线路配置的直接链接" title="14.6 线路配置的直接链接">​</a></h3>
+<p>多线路播放功能支持内外网用户根据网络环境选择不同的播放地址，从而节省流量并提升播放体验，特别适用于内网穿透、网络代理等复杂网络环境。</p>
+<p>点击【添加线路】，在弹出框中填写IP地址、选择协议端口，在播放视频流时，可自主选择播放线路。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144625048" src="../../../assets/images/image-20250711144625048-f6243b8cec4c735b8431d423a19deec7.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="147-用户管理">14.7 用户管理<a href="#147-用户管理" class="hash-link" aria-label="14.7 用户管理的直接链接" title="14.7 用户管理的直接链接">​</a></h3>
+<p>在这里可以添加 <code>管理员</code> 信息和<code>普通用户</code>信息；管理员的权限大于普通用户。</p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="1471-添加用户">14.7.1 添加用户<a href="#1471-添加用户" class="hash-link" aria-label="14.7.1 添加用户的直接链接" title="14.7.1 添加用户的直接链接">​</a></h4>
+<p>点击【添加用户】，填写相关信息，即可成功添加用户。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144740865" src="../../../assets/images/image-20250711144740865-948dc59a756369bbd6af196f28bf7efe.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144805992" src="../../../assets/images/image-20250711144805992-b0066beb6d0dcf2a551112a931879d0e.png" width="865" height="238" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="1472-分配通道">14.7.2 分配通道<a href="#1472-分配通道" class="hash-link" aria-label="14.7.2 分配通道的直接链接" title="14.7.2 分配通道的直接链接">​</a></h4>
+<p>为用户分配通道，该用户登录平台后，只能查看分配给自己的通道。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144844630" src="../../../assets/images/image-20250711144844630-debd6e211abf53961d92e4ed3ed5a297.png" width="865" height="245" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144852763" src="../../../assets/images/image-20250711144852763-960d96d064afdb8fca3c988ccdcdd260.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="15-高级配置">15. 高级配置<a href="#15-高级配置" class="hash-link" aria-label="15. 高级配置的直接链接" title="15. 高级配置的直接链接">​</a></h2>
+<p>该模块支持基于 GB28181 协议的级联对接、推流列表、平台日志监控、开发者鉴权配置及系统信息管理等，提供全面的配置与运维管理功能。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144900977" src="../../../assets/images/image-20250711144900977-594eedd30a4620b60c0a6e008d3ecac4.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="151-国标级联">15.1 国标级联<a href="#151-国标级联" class="hash-link" aria-label="15.1 国标级联的直接链接" title="15.1 国标级联的直接链接">​</a></h3>
+<p>此处的功能是 专用于向上级平台注册/级联的相关参数，以确保与上级平台的顺利对接与数据交互。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144906773" src="../../../assets/images/image-20250711144906773-34f591920f8c67e631d0f8c335eb2d14.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144918091" src="../../../assets/images/image-20250711144918091-951c0a9faacf1d2bd13122be139f2c43.png" width="865" height="213" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="1511-选择通道">15.1.1 选择通道<a href="#1511-选择通道" class="hash-link" aria-label="15.1.1 选择通道的直接链接" title="15.1.1 选择通道的直接链接">​</a></h4>
+<p>选择需要推送到上级平台的通道，支持批量选择：</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144945894" src="../../../assets/images/image-20250711144945894-b89ceabcec9b15d1ffa43234aae7c5c5.png" width="865" height="215" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711144952658" src="../../../assets/images/image-20250711144952658-14963b7fbe48370cd5f9ee7b7ccb158a.png" width="865" height="234" class="img_ev3q"></p>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="1512-主动推送级联通道">15.1.2 主动推送级联通道<a href="#1512-主动推送级联通道" class="hash-link" aria-label="15.1.2 主动推送级联通道的直接链接" title="15.1.2 主动推送级联通道的直接链接">​</a></h4>
+<p>点击“主动推送级联通道”的图标即可向上级平台推送通道。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145016289" src="../../../assets/images/image-20250711145016289-304cca18ccb1a5effd1263cdc59c59d4.png" width="865" height="220" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="152-推流列表">15.2 推流列表<a href="#152-推流列表" class="hash-link" aria-label="15.2 推流列表的直接链接" title="15.2 推流列表的直接链接">​</a></h3>
+<p>支持对推流数据进行统一展示与管理，可实时查看和管理平台当前推流信息，助力用户高效查看与分析平台推流状态。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145032776" src="../../../assets/images/image-20250711145032776-50919be8570841d51ee276ec3b7e9631.png" width="865" height="283" class="img_ev3q"></p>
+<p>支持对视频流进行播放控制、查看推流详情及流日志等操作。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145045082" src="../../../assets/images/image-20250711145045082-b86d29bdfe29c38a2802fa9ee56b8890.png" width="865" height="282" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145054186" src="../../../assets/images/image-20250711145054186-ca24bcb252f21acc60898a7cbd36b328.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="153-sip-日志">15.3 SIP 日志<a href="#153-sip-日志" class="hash-link" aria-label="15.3 SIP 日志的直接链接" title="15.3 SIP 日志的直接链接">​</a></h3>
+<p>支持通过 SIP 日志进行问题排查，能够快速精准定位问题所在；支持清除、自动滚动以及日志下载。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145103381" src="../../../assets/images/image-20250711145103381-e626d5d702a233929ca3e21507147377.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="154-接口日志">15.4 接口日志<a href="#154-接口日志" class="hash-link" aria-label="15.4 接口日志的直接链接" title="15.4 接口日志的直接链接">​</a></h3>
+<p>记录接口调用的工具，主要作用在于帮助快速定位问题，支持按用户名、描述、时间等维度查询日志；支持一键重置。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145110176" src="../../../assets/images/image-20250711145110176-5096e34311967eac9cee2a9368962978.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="155-系统日志">15.5 系统日志<a href="#155-系统日志" class="hash-link" aria-label="15.5 系统日志的直接链接" title="15.5 系统日志的直接链接">​</a></h3>
+<p>记录了系统的运行状态、错误信息和安全事件，为系统管理员提供了排查问题和优化系统的重要依据，支持将日志下载到本地。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145115153" src="../../../assets/images/image-20250711145115153-20ea3ef33e1e0179932591556a34a562.png" width="865" height="248" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="156-日志--pprof">15.6 日志 &amp; PProf<a href="#156-日志--pprof" class="hash-link" aria-label="15.6 日志 &amp; PProf的直接链接" title="15.6 日志 &amp; PProf的直接链接">​</a></h3>
+<p>支持配置日志级别，包括info、debug、warn和error，用户可以更好地监控系统运行状态并快速定位问题。</p>
+<p>支持自定义添加PProf IP白名单。用户可以通过配置白名单，仅允许特定IP地址访问PProf调试接口，从而防止未经授权的访问。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145122451" src="../../../assets/images/image-20250711145122451-d67131fc2db0bc53d3823924b8213223.png" width="865" height="240" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="157-计划模板">15.7 计划模板<a href="#157-计划模板" class="hash-link" aria-label="15.7 计划模板的直接链接" title="15.7 计划模板的直接链接">​</a></h3>
+<p>配置计划模版，这里可以添加或修改计划模版，可以快捷复制。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145142774" src="../../../assets/images/image-20250711145142774-35be3cf0a331489f9231542368a2b60f.png" width="864" height="432" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145146940" src="../../../assets/images/image-20250711145146940-5ac00d2243070e4f4cc20b95f876ad84.png" width="864" height="432" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="158-字典管理">15.8 字典管理<a href="#158-字典管理" class="hash-link" aria-label="15.8 字典管理的直接链接" title="15.8 字典管理的直接链接">​</a></h3>
+<p>支持查看或添加报警级别、报警方式、报警类型、云存储类型、编码设备类型和设备云台类型。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145151653" src="../../../assets/images/image-20250711145151653-b5ebe23d99d020a4833c545e40193a58.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145157824" src="../../../assets/images/image-20250711145157824-37efdb3a6856b20b690ef56394f68e1d.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="159-算法类型">15.9 算法类型<a href="#159-算法类型" class="hash-link" aria-label="15.9 算法类型的直接链接" title="15.9 算法类型的直接链接">​</a></h3>
+<p>支持对算法仓中的算法模块进行自定义添加与详情描述，并支持进行场景的划分。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145202710" src="../../../assets/images/image-20250711145202710-e81b79d6521bc3f09d5404d15d70a26f.png" width="865" height="392" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145211348" src="../../../assets/images/image-20250711145211348-c847f04e7f7f017fe190a279f5925b22.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="1510-开发鉴权">15.10 开发鉴权<a href="#1510-开发鉴权" class="hash-link" aria-label="15.10 开发鉴权的直接链接" title="15.10 开发鉴权的直接链接">​</a></h3>
+<p>为开发者提供平台集成与开发的鉴权管理功能，支持开发者账号的添加、修改和删除操作。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145217142" src="../../../assets/images/image-20250711145217142-1045ff1643282bee557b8fb2142c9587.png" width="865" height="269" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="1511-定时任务">15.11 定时任务<a href="#1511-定时任务" class="hash-link" aria-label="15.11 定时任务的直接链接" title="15.11 定时任务的直接链接">​</a></h3>
+<p>支持任务重载、暂停及立即执行，涵盖清理操作日志、报警记录和验证码等多项维护操作。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145221090" src="../../../assets/images/image-20250711145221090-64a26eab1a363f35f901a6b5b5f54245.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="1512-文本编辑模式">15.12 文本编辑模式<a href="#1512-文本编辑模式" class="hash-link" aria-label="15.12 文本编辑模式的直接链接" title="15.12 文本编辑模式的直接链接">​</a></h3>
+<p>支持在线编辑服务器配置文件。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145227615" src="../../../assets/images/image-20250711145227615-8aa99e9471b7d3f617383aa2869a734e.png" width="865" height="392" class="img_ev3q"></p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="1513-系统信息">15.13 系统信息<a href="#1513-系统信息" class="hash-link" aria-label="15.13 系统信息的直接链接" title="15.13 系统信息的直接链接">​</a></h3>
+<p>包含系统版本、授权状态等信息，并提供一键升级、自动检查更新、服务重启等操作，确保系统高效运行。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145232141" src="../../../assets/images/image-20250711145232141-2d6311c49fa9520f9020d406a87db95e.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="16-产品购买">16. 产品购买<a href="#16-产品购买" class="hash-link" aria-label="16. 产品购买的直接链接" title="16. 产品购买的直接链接">​</a></h2>
+<p>用户可依据具体需求（如通道数量、激活天数等）在线购买激活文件，轻松完成  下单与支付流程。续期与扩容时，通道数和激活天数可以自行选择（通道数最低 10 路），产品的 MD5 和机器编码系统会自动带出。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145236894" src="../../../assets/images/image-20250711145236894-418b68ec9f174869d78bae0b8dabf809.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="17-网页小工具">17. 网页小工具<a href="#17-网页小工具" class="hash-link" aria-label="17. 网页小工具的直接链接" title="17. 网页小工具的直接链接">​</a></h2>
+<p>平台界面右下工具栏提供小工具，包括技术使用帮助、API 接口文档，并支持简体中文、繁体中文和英文的多语言界面切换。</p>
+<p><img decoding="async" loading="lazy" alt="image-20250711145241991" src="../../../assets/images/image-20250711145241991-28c7213509c1d10d5d9f33ebd45b056b.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="18-修改密码退出登录">18. 修改密码&amp;退出登录<a href="#18-修改密码退出登录" class="hash-link" aria-label="18. 修改密码&amp;退出登录的直接链接" title="18. 修改密码&amp;退出登录的直接链接">​</a></h2>
+<p><img decoding="async" loading="lazy" alt="image-20250711145349056" src="../../../assets/images/image-20250711145349056-e56cf44528d10042bd7040a9524682de.png" width="865" height="392" class="img_ev3q"></p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="19-服务升级">19. 服务升级<a href="#19-服务升级" class="hash-link" aria-label="19. 服务升级的直接链接" title="19. 服务升级的直接链接">​</a></h2>
+<p>您可以在网页上传升级包进行升级，在使用「服务升级」之前，请确保您的程序是以管理员权限运行，拥有可写可执行权限。</p>
+<p><code>gbs</code> 或 <code>gbs.exe</code> 为 linux/windows 升级包，您可以点击「服务升级」上传名为 <code>gbs</code> 的升级包，稍 等 15 秒左右，将会提示您升级成功。</p>
+<p><img decoding="async" loading="lazy" alt="system2.png" src="../../../assets/images/system2-de688eb59d5b63b5d32f2ce8ec0add89.png" width="1920" height="911" class="img_ev3q"></p></div></article><nav class="pagination-nav docusaurus-mt-lg" aria-label="文件选项卡"><a class="pagination-nav__link pagination-nav__link--prev" href="/docs/down/EasyGBS"><div class="pagination-nav__sublabel">上一页</div><div class="pagination-nav__label">EasyGBS下载</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/docs/down/docker-deployment"><div class="pagination-nav__sublabel">下一页</div><div class="pagination-nav__label">Docker部署教程</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#1-使用手册" class="table-of-contents__link toc-highlight">1. 使用手册</a><ul><li><a href="#11-运行环境" class="table-of-contents__link toc-highlight">1.1 运行环境</a></li><li><a href="#12-端口信息" class="table-of-contents__link toc-highlight">1.2 端口信息</a></li><li><a href="#13-api接口文档" class="table-of-contents__link toc-highlight">1.3 API接口文档</a></li></ul></li><li><a href="#2-软件安装" class="table-of-contents__link toc-highlight">2. 软件安装</a><ul><li><a href="#21-下载安装" class="table-of-contents__link toc-highlight">2.1 下载安装</a></li></ul></li><li><a href="#3-内置文件说明" class="table-of-contents__link toc-highlight">3. 内置文件说明</a></li><li><a href="#4-用户登录" class="table-of-contents__link toc-highlight">4. 用户登录</a><ul><li><a href="#41-访问登录" class="table-of-contents__link toc-highlight">4.1 访问登录</a></li><li><a href="#42-网络选择" class="table-of-contents__link toc-highlight">4.2 网络选择</a></li><li><a href="#43-密码修改" class="table-of-contents__link toc-highlight">4.3 密码修改</a></li><li><a href="#44-新用户名和密码登录" class="table-of-contents__link toc-highlight">4.4 新用户名和密码登录</a></li></ul></li><li><a href="#5-首页概览" class="table-of-contents__link toc-highlight">5. 首页概览</a><ul><li><a href="#51-首页概览" class="table-of-contents__link toc-highlight">5.1 首页概览</a></li><li><a href="#52-离线数" class="table-of-contents__link toc-highlight">5.2 离线数</a></li><li><a href="#53-流列表" class="table-of-contents__link toc-highlight">5.3 流列表</a></li></ul></li><li><a href="#6-设备列表" class="table-of-contents__link toc-highlight">6. 设备列表</a><ul><li><a href="#61-设备添加" class="table-of-contents__link toc-highlight">6.1 设备添加</a></li><li><a href="#62-导入设备" class="table-of-contents__link toc-highlight">6.2 导入设备</a></li><li><a href="#63-gb28181-设备接入" class="table-of-contents__link toc-highlight">6.3 GB28181 设备接入</a></li><li><a href="#64-海康设备-gb28181-接入" class="table-of-contents__link toc-highlight">6.4 海康设备 GB28181 接入</a></li><li><a href="#65-大华设备-gb28181-接入" class="table-of-contents__link toc-highlight">6.5 大华设备 GB28181 接入</a></li><li><a href="#66-宇视设备-gb28181-接入" class="table-of-contents__link toc-highlight">6.6 宇视设备 GB28181 接入</a></li><li><a href="#67-nvr-硬件-gb28181-接入" class="table-of-contents__link toc-highlight">6.7 NVR 硬件 GB28181 接入</a></li><li><a href="#68-onvif-接入" class="table-of-contents__link toc-highlight">6.8 ONVIF 接入</a></li><li><a href="#69-rtmp-推流" class="table-of-contents__link toc-highlight">6.9 RTMP 推流</a></li><li><a href="#610-pull-接入" class="table-of-contents__link toc-highlight">6.10 PULL 接入</a></li><li><a href="#611-筛选功能" class="table-of-contents__link toc-highlight">6.11 筛选功能</a></li><li><a href="#612-视图模式" class="table-of-contents__link toc-highlight">6.12 视图模式</a></li><li><a href="#613-绑定线路" class="table-of-contents__link toc-highlight">6.13 绑定线路</a></li><li><a href="#614-通道列表" class="table-of-contents__link toc-highlight">6.14 通道列表</a></li><li><a href="#615-状态日志" class="table-of-contents__link toc-highlight">6.15 状态日志</a></li><li><a href="#616-订阅项目" class="table-of-contents__link toc-highlight">6.16 订阅项目</a></li><li><a href="#617-设备诊断" class="table-of-contents__link toc-highlight">6.17 设备诊断</a></li><li><a href="#618-国标传输协议" class="table-of-contents__link toc-highlight">6.18 国标传输协议</a></li></ul></li><li><a href="#7-视频调阅" class="table-of-contents__link toc-highlight">7. 视频调阅</a><ul><li><a href="#71-设备树" class="table-of-contents__link toc-highlight">7.1 设备树</a></li><li><a href="#72-分屏模式" class="table-of-contents__link toc-highlight">7.2 分屏模式</a></li><li><a href="#73-一键清屏功能" class="table-of-contents__link toc-highlight">7.3 一键清屏功能</a></li><li><a href="#74-预设功能" class="table-of-contents__link toc-highlight">7.4 预设功能</a></li><li><a href="#75-分组" class="table-of-contents__link toc-highlight">7.5 分组</a></li><li><a href="#76-云台控制" class="table-of-contents__link toc-highlight">7.6 云台控制</a></li></ul></li><li><a href="#8-录像回放" class="table-of-contents__link toc-highlight">8. 录像回放</a><ul><li><a href="#81-录像计划" class="table-of-contents__link toc-highlight">8.1 录像计划</a></li></ul></li><li><a href="#82-计划模板" class="table-of-contents__link toc-highlight">8.2 计划模板</a></li><li><a href="#9-报警查询" class="table-of-contents__link toc-highlight">9. 报警查询</a><ul><li><a href="#91-添加报警预案" class="table-of-contents__link toc-highlight">9.1 添加报警预案</a></li><li><a href="#92-筛选" class="table-of-contents__link toc-highlight">9.2 筛选</a></li></ul></li><li><a href="#10-分析告警" class="table-of-contents__link toc-highlight">10. 分析告警</a></li><li><a href="#11-功能搜索" class="table-of-contents__link toc-highlight">11. 功能搜索</a></li><li><a href="#12-插件管理" class="table-of-contents__link toc-highlight">12. 插件管理</a><ul><li><a href="#121-安装服务" class="table-of-contents__link toc-highlight">12.1 安装服务</a></li><li><a href="#122-配置服务" class="table-of-contents__link toc-highlight">12.2 配置服务</a></li><li><a href="#123-添加算法" class="table-of-contents__link toc-highlight">12.3 添加算法</a></li><li><a href="#124-查看告警" class="table-of-contents__link toc-highlight">12.4 查看告警</a></li></ul></li><li><a href="#13-算法仓" class="table-of-contents__link toc-highlight">13. 算法仓</a></li><li><a href="#14-基础配置" class="table-of-contents__link toc-highlight">14. 基础配置</a><ul><li><a href="#141-基础配置" class="table-of-contents__link toc-highlight">14.1 基础配置</a></li><li><a href="#142-前端配置" class="table-of-contents__link toc-highlight">14.2 前端配置</a></li><li><a href="#143-国标配置" class="table-of-contents__link toc-highlight">14.3 国标配置</a></li><li><a href="#144-分发与录像" class="table-of-contents__link toc-highlight">14.4 分发与录像</a></li><li><a href="#145-远程控制" class="table-of-contents__link toc-highlight">14.5 远程控制</a></li><li><a href="#146-线路配置" class="table-of-contents__link toc-highlight">14.6 线路配置</a></li><li><a href="#147-用户管理" class="table-of-contents__link toc-highlight">14.7 用户管理</a></li></ul></li><li><a href="#15-高级配置" class="table-of-contents__link toc-highlight">15. 高级配置</a><ul><li><a href="#151-国标级联" class="table-of-contents__link toc-highlight">15.1 国标级联</a></li><li><a href="#152-推流列表" class="table-of-contents__link toc-highlight">15.2 推流列表</a></li><li><a href="#153-sip-日志" class="table-of-contents__link toc-highlight">15.3 SIP 日志</a></li><li><a href="#154-接口日志" class="table-of-contents__link toc-highlight">15.4 接口日志</a></li><li><a href="#155-系统日志" class="table-of-contents__link toc-highlight">15.5 系统日志</a></li><li><a href="#156-日志--pprof" class="table-of-contents__link toc-highlight">15.6 日志 &amp; PProf</a></li><li><a href="#157-计划模板" class="table-of-contents__link toc-highlight">15.7 计划模板</a></li><li><a href="#158-字典管理" class="table-of-contents__link toc-highlight">15.8 字典管理</a></li><li><a href="#159-算法类型" class="table-of-contents__link toc-highlight">15.9 算法类型</a></li><li><a href="#1510-开发鉴权" class="table-of-contents__link toc-highlight">15.10 开发鉴权</a></li><li><a href="#1511-定时任务" class="table-of-contents__link toc-highlight">15.11 定时任务</a></li><li><a href="#1512-文本编辑模式" class="table-of-contents__link toc-highlight">15.12 文本编辑模式</a></li><li><a href="#1513-系统信息" class="table-of-contents__link toc-highlight">15.13 系统信息</a></li></ul></li><li><a href="#16-产品购买" class="table-of-contents__link toc-highlight">16. 产品购买</a></li><li><a href="#17-网页小工具" class="table-of-contents__link toc-highlight">17. 网页小工具</a></li><li><a href="#18-修改密码退出登录" class="table-of-contents__link toc-highlight">18. 修改密码&amp;退出登录</a></li><li><a href="#19-服务升级" class="table-of-contents__link toc-highlight">19. 服务升级</a></li></ul></div></div></div></div></main></div></div></div></div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "android": {
+    "is_push": true,
+    "latest_version": "2.0.1",
+    "force_update": "",
+    "download_url": "https://www.easygbs.com/public/EasyGBS_2.0.1.apk",
+    "md5": "df2a26bbaa60c5451e41fab6bf173ec4",
+    "release_notes": [
+      "1. EasyGBS 移动客户端首个版本",
+      "2. 支持服务器地址登录与自动登录",
+      "3. 支持 GB28181 语音对讲、直播截图与录像"
+    ],
+    "release_date": "2026-10-23"
+  },
+  "ios": {
+    "is_push": true,
+    "latest_version": "1.0.1",
+    "force_update": "",
+    "appstore_url": "https://apps.apple.com/app/id1234567890",
+    "release_notes": [
+      "1. EasyGBS 移动客户端首个版本",
+      "2. 支持服务器地址登录与自动登录",
+      "3. 支持 GB28181 语音对讲、直播截图与录像"
+    ],
+    "release_date": "2026-10-22"
+  }
+}
