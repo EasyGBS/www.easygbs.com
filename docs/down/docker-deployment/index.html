@@ -24,6 +24,7 @@ window.fetch=function(i,init){var u=String(i&&i.url!==undefined?i.url:i),m=u.mat
 <meta data-rh="true" name="twitter:title" content="EasyGBS Docker部署教程_Docker Compose一键部署">
 <meta data-rh="true" name="twitter:description" content="EasyGBS Docker部署教程，支持Docker Compose一键拉取并启动，以及离线镜像导入部署，快速在Linux服务器上部署EasyGBS国标GB28181视频平台。">
 <meta data-rh="true" name="twitter:image" content="https://www.easygbs.com/img/showcase.png">
+<meta data-rh="true" name="robots" content="noindex,follow">
 <script type="application/ld+json" id="seo-jsonld">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "EasyGBS Docker部署教程_Docker Compose一键部署", "description": "EasyGBS Docker部署教程，支持Docker Compose一键拉取并启动，以及离线镜像导入部署，快速在Linux服务器上部署EasyGBS国标GB28181视频平台。", "url": "https://www.easygbs.com/docs/doc/docker-deployment", "inLanguage": "zh-CN", "publisher": {"@type": "Organization", "name": "安徽旭帆信息科技有限公司", "url": "https://www.easygbs.com/"}}</script>
 <script src="../../../assets/js/seo.js" defer></script>
 </head>
@@ -65,7 +66,7 @@ window.fetch=function(i,init){var u=String(i&&i.url!==undefined?i.url:i),m=u.mat
 <div class="language-shell codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_biex"><pre tabindex="0" class="prism-code language-shell codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#bfc7d5"><span class="token plain">king@king:/mnt/c/Users/hua$ docker image ls</span><br></span><span class="token-line" style="color:#bfc7d5"><span class="token plain">REPOSITORY                                              TAG       IMAGE ID       CREATED        SIZE</span><br></span><span class="token-line" style="color:#bfc7d5"><span class="token plain">registry.cn-shanghai.aliyuncs.com/rustc/easygbs_amd64   v1        ca95277d3253   4 days ago     158MB</span><br></span></code></pre><div class="buttonGroup__atx"><button type="button" aria-label="复制代码到剪贴板" title="复制" class="clean-btn"><span class="copyButtonIcons_eSgA" aria-hidden="true"><svg viewBox="0 0 24 24" class="copyButtonIcon_y97N"><path fill="currentColor" d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z"></path></svg><svg viewBox="0 0 24 24" class="copyButtonSuccessIcon_LjdS"><path fill="currentColor" d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"></path></svg></span></button></div></div></div>
 <ol>
 <li>
-<p>如上图所示，<code>registry.cn-shanghai.aliyuncs.com/rustc/easygbs_amd64</code>对应的就是镜像 ID 就是<code>ca95277d3253</code>,在启动容器是，可以输入前几位如<code>ca95</code>只要能唯一标 识该镜像就可以。</p>
+<p>如上图所示，<code>registry.cn-shanghai.aliyuncs.com/rustc/easygbs_amd64</code>对应的就是镜像 ID 就是<code>ca95277d3253</code>,在启动容器是，可以输入前几位如<code>ca95</code>只要能唯一标识该镜像就可以。</p>
 </li>
 <li>
 <p>实际的镜像 ID 会根据版本的不同而变化，如果通过镜像名称无法启动，可以根据实际情况采用镜像 ID 的方式启动容器。</p>

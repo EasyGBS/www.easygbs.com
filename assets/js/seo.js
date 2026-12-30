@@ -10,13 +10,13 @@
   "/market": {"t": "EasyGBS扩展市场_视频平台插件下载与安装", "d": "EasyGBS扩展市场提供平台功能扩展插件，下载后拖入EasyGBS服务扩展界面即可安装，快速扩展视频监控平台能力，满足不同行业场景的个性化需求。", "k": "EasyGBS扩展市场,EasyGBS插件,视频平台插件,插件下载,插件安装,功能扩展,GB28181插件", "c": "https://www.easygbs.com/market"},
   "/docs/doc/user-guide": {"t": "EasyGBS使用手册_安装部署与配置教程", "d": "EasyGBS使用手册详细介绍平台运行环境、服务器与通道配置、带宽和录像存储要求、安装部署、设备接入、GB28181配置等，帮助用户快速完成EasyGBS视频平台的安装与使用。", "k": "EasyGBS使用手册,EasyGBS教程,EasyGBS配置,GB28181平台部署,视频平台使用教程,EasyGBS安装,EasyGBS运行环境,EasyGBS录像配置", "c": "https://www.easygbs.com/docs/doc/user-guide"},
   "/docs/doc/docker-deployment": {"t": "EasyGBS Docker部署教程_Docker Compose一键部署", "d": "EasyGBS Docker部署教程，支持Docker Compose一键拉取并启动，以及离线镜像导入部署，快速在Linux服务器上部署EasyGBS国标GB28181视频平台。", "k": "EasyGBS Docker部署,EasyGBS Docker,EasyGBS部署教程,Docker Compose部署,GB28181 Docker,视频平台Docker部署,离线镜像部署", "c": "https://www.easygbs.com/docs/doc/docker-deployment"},
-  "/docs/doc/api-docs": {"t": "EasyGBS API文档_GBS开放接口文档", "d": "EasyGBS API文档提供GBS平台开放接口说明与在线接口文档，方便开发者进行EasyGBS二次开发与系统集成。", "k": "EasyGBS API,EasyGBS接口文档,GBS接口文档,GB28181 API,视频平台开放接口,视频平台二次开发接口", "c": "https://www.easygbs.com/docs/doc/api-docs"},
+  "/docs/doc/api-docs": {"t": "EasyGBS API文档_GBS开放接口文档", "d": "EasyGBS API文档提供GBS平台开放接口说明与在线调试入口，涵盖登录鉴权、设备管理、通道查询、实时预览、录像回放、告警订阅与级联配置等接口分组，支持HTTP/HTTPS调用与Token鉴权，方便开发者进行EasyGBS二次开发与业务系统集成。", "k": "EasyGBS API,EasyGBS接口文档,GBS接口文档,GB28181 API,视频平台开放接口,视频平台二次开发接口", "c": "https://www.easygbs.com/docs/doc/api-docs"},
   "/docs/doc/gb28181-protocol": {"t": "GB28181协议文档_GB/T 28181标准PDF下载", "d": "GB28181协议文档专题，提供GB/T 28181-2011、2014、2016、2022各版本国家标准PDF下载，帮助开发者与集成商深入了解国标视频监控联网协议。", "k": "GB28181协议,GB/T28181,GB28181-2016,GB28181-2022,GB28181-2014,GB28181-2011,GB28181标准,GB28181协议文档,GB28181 PDF下载,国标视频监控协议", "c": "https://www.easygbs.com/docs/doc/gb28181-protocol"},
   "/docs/down/easygbs": {"t": "EasyGBS下载_EasyGBS视频平台软件安装包下载", "d": "EasyGBS下载页面，提供EasyGBS国标GB28181视频平台软件下载，支持Windows、Linux、Docker等部署版本，并配套使用手册、Docker部署教程、API文档与GB28181协议文档。", "k": "EasyGBS下载,EasyGBS软件下载,EasyGBS安装包,GB28181视频平台下载,视频平台下载,EasyGBS Docker版,EasyGBS Windows版,EasyGBS Linux版", "c": "https://www.easygbs.com/docs/down/EasyGBS"},
-  "/docs/down/user-guide": {"t": "EasyGBS使用手册_安装部署与配置教程", "d": "EasyGBS使用手册详细介绍平台运行环境、服务器与通道配置、带宽和录像存储要求、安装部署、设备接入、GB28181配置等，帮助用户快速完成EasyGBS视频平台的安装与使用。", "k": "EasyGBS使用手册,EasyGBS教程,EasyGBS配置,GB28181平台部署,视频平台使用教程,EasyGBS安装,EasyGBS运行环境,EasyGBS录像配置", "c": "https://www.easygbs.com/docs/doc/user-guide"},
-  "/docs/down/docker-deployment": {"t": "EasyGBS Docker部署教程_Docker Compose一键部署", "d": "EasyGBS Docker部署教程，支持Docker Compose一键拉取并启动，以及离线镜像导入部署，快速在Linux服务器上部署EasyGBS国标GB28181视频平台。", "k": "EasyGBS Docker部署,EasyGBS Docker,EasyGBS部署教程,Docker Compose部署,GB28181 Docker,视频平台Docker部署,离线镜像部署", "c": "https://www.easygbs.com/docs/doc/docker-deployment"},
-  "/docs/down/api-docs": {"t": "EasyGBS API文档_GBS开放接口文档", "d": "EasyGBS API文档提供GBS平台开放接口说明与在线接口文档，方便开发者进行EasyGBS二次开发与系统集成。", "k": "EasyGBS API,EasyGBS接口文档,GBS接口文档,GB28181 API,视频平台开放接口,视频平台二次开发接口", "c": "https://www.easygbs.com/docs/doc/api-docs"},
-  "/docs/down/gb28181-protocol": {"t": "GB28181协议文档_GB/T 28181标准PDF下载", "d": "GB28181协议文档专题，提供GB/T 28181-2011、2014、2016、2022各版本国家标准PDF下载，帮助开发者与集成商深入了解国标视频监控联网协议。", "k": "GB28181协议,GB/T28181,GB28181-2016,GB28181-2022,GB28181-2014,GB28181-2011,GB28181标准,GB28181协议文档,GB28181 PDF下载,国标视频监控协议", "c": "https://www.easygbs.com/docs/doc/gb28181-protocol"},
+  "/docs/down/user-guide": {"t": "EasyGBS使用手册_安装部署与配置教程", "d": "EasyGBS使用手册详细介绍平台运行环境、服务器与通道配置、带宽和录像存储要求、安装部署、设备接入、GB28181配置等，帮助用户快速完成EasyGBS视频平台的安装与使用。", "k": "EasyGBS使用手册,EasyGBS教程,EasyGBS配置,GB28181平台部署,视频平台使用教程,EasyGBS安装,EasyGBS运行环境,EasyGBS录像配置", "c": "https://www.easygbs.com/docs/doc/user-guide", "r": "noindex,follow"},
+  "/docs/down/docker-deployment": {"t": "EasyGBS Docker部署教程_Docker Compose一键部署", "d": "EasyGBS Docker部署教程，支持Docker Compose一键拉取并启动，以及离线镜像导入部署，快速在Linux服务器上部署EasyGBS国标GB28181视频平台。", "k": "EasyGBS Docker部署,EasyGBS Docker,EasyGBS部署教程,Docker Compose部署,GB28181 Docker,视频平台Docker部署,离线镜像部署", "c": "https://www.easygbs.com/docs/doc/docker-deployment", "r": "noindex,follow"},
+  "/docs/down/api-docs": {"t": "EasyGBS API文档_GBS开放接口文档", "d": "EasyGBS API文档提供GBS平台开放接口说明与在线调试入口，涵盖登录鉴权、设备管理、通道查询、实时预览、录像回放、告警订阅与级联配置等接口分组，支持HTTP/HTTPS调用与Token鉴权，方便开发者进行EasyGBS二次开发与业务系统集成。", "k": "EasyGBS API,EasyGBS接口文档,GBS接口文档,GB28181 API,视频平台开放接口,视频平台二次开发接口", "c": "https://www.easygbs.com/docs/doc/api-docs", "r": "noindex,follow"},
+  "/docs/down/gb28181-protocol": {"t": "GB28181协议文档_GB/T 28181标准PDF下载", "d": "GB28181协议文档专题，提供GB/T 28181-2011、2014、2016、2022各版本国家标准PDF下载，帮助开发者与集成商深入了解国标视频监控联网协议。", "k": "GB28181协议,GB/T28181,GB28181-2016,GB28181-2022,GB28181-2014,GB28181-2011,GB28181标准,GB28181协议文档,GB28181 PDF下载,国标视频监控协议", "c": "https://www.easygbs.com/docs/doc/gb28181-protocol", "r": "noindex,follow"},
   '/__404__': {"t": "页面不存在 - EasyGBS", "d": "您访问的页面不存在或已被移除，请返回 EasyGBS 首页查看国标GB28181视频平台、算法仓、硬件设备等内容。", "k": "EasyGBS,GB28181视频平台,页面不存在", "c": "", "r": "noindex,follow"}
   };
   function norm() {
@@ -88,7 +88,56 @@
     }
     if (el.textContent !== txt) el.textContent = txt;
   }
-  var applying = false, mo = null, timer = null;
+  var ALTS = {
+    "showcase.png": "EasyGBS国标GB28181视频平台Web管理界面展示",
+    "easynvr-architecture.png": "EasyGBS视频监控平台产品架构图，包含业务层、EasyGBS基础能力与设备层",
+    "vendors.png": "EasyGBS兼容海康威视、大华、宇视、萤石、天地伟业、华为等厂商设备",
+    "icon1.png": "简单便捷图标",
+    "icon2.png": "API接口图标",
+    "icon3.png": "轻便易用图标",
+    "icon4.png": "无限制接入图标",
+    "icon5.png": "可跨平台图标",
+    "icon6.png": "按需直播图标",
+    "android.png": "EasyGBS Android客户端下载二维码",
+    "ios.png": "EasyGBS iOS客户端下载二维码",
+    "hardware.png": "EasyGBS配套高清推流摄像机、4G无线车载摄像机与智能单兵等硬件设备"
+  };
+  var MALL_ALTS = [
+    "EasyGBS 前端源码商品图",
+    "EasyGBD SDK源码商品图",
+    "EasyGBS APP(Android&iOS)源码商品图",
+    "EasyGBS小程序源码商品图",
+    "GB28181/RTMP摄像机(枪机)商品图",
+    "GB28181/RTMP摄像机(半球)商品图"
+  ];
+  function applyAlts(path) {
+    if (document.documentElement.getAttribute("data-has-hydrated") !== "true") return;
+    var imgs = document.querySelectorAll("img[src]");
+    var n = 0;
+    for (var i = 0; i < imgs.length; i++) {
+      var im = imgs[i];
+      if (im.hasAttribute("alt")) continue;
+      var fn = (im.getAttribute("src") || "").split("/").pop().split("?")[0];
+      if (ALTS[fn]) { im.setAttribute("alt", ALTS[fn]); continue; }
+      if (path === "/mall" && MALL_ALTS[n]) { im.setAttribute("alt", MALL_ALTS[n]); n++; }
+    }
+  }
+  function syncStaticBody(path) {
+    if (document.documentElement.getAttribute("data-has-hydrated") !== "true") return;
+    var blocks = document.querySelectorAll("[data-seo-inject]");
+    for (var i = 0; i < blocks.length; i++) {
+      var b = blocks[i];
+      if (b.getAttribute("data-seo-route") === path) {
+        var host = document.querySelector(b.getAttribute("data-seo-inject"));
+        if (!host) continue;
+        b.style.display = "";
+        if (b.parentNode !== host) host.appendChild(b);
+      } else {
+        b.style.display = "none";
+      }
+    }
+  }
+  var applying = false, mo = null, htmlMo = null, timer = null;
   function apply() {
     if (applying) return;
     applying = true;
@@ -114,6 +163,8 @@
       setLink("canonical", d.c || "");
       setLink("alternate", d.c || "", "zh-Hans");
       setLink("alternate", d.c || "", "x-default");
+      syncStaticBody(path);
+      applyAlts(path);
     } catch (e) {}
     if (mo) { mo.observe(document.head, { childList: true, subtree: true, characterData: true, attributes: true }); }
     applying = false;
@@ -124,6 +175,13 @@
   }
   mo = new MutationObserver(schedule);
   if (document.head) mo.observe(document.head, { childList: true, subtree: true, characterData: true, attributes: true });
+  htmlMo = new MutationObserver(function () {
+    if (document.documentElement.getAttribute("data-has-hydrated") === "true") {
+      htmlMo.disconnect();
+      apply();
+    }
+  });
+  htmlMo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-has-hydrated"] });
   ["pushState", "replaceState"].forEach(function (k) {
     var orig = history[k];
     if (typeof orig !== "function" || orig.__seoHooked) return;

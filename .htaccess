@@ -1,0 +1,5 @@
+# Apache 静态站点 404 映射：返回站点自定义 404.html 并保持 404 状态码
+ErrorDocument 404 /404.html
+
+# 禁止目录列表，避免暴露站点结构
+Options -Indexes
