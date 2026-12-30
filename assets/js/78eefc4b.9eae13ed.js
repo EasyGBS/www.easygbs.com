@@ -31,7 +31,7 @@ var s1=B((typeof window!=="undefined"&&window.__HW_DATA__)||null),data=s1[0],set
 var s2=B(0),cat=s2[0],setCat=s2[1];
 var s3=B(""),pid=s3[0],setPid=s3[1];
 var s4=B(0),tab=s4[0],setTab=s4[1];
-var imgBase=(function(){var p="";try{p=(window.location&&window.location.pathname)||""}catch(e){}return /\/hardware(\/|$)/.test(p)?"../img/hardware/":"./img/hardware/"})(),
+var imgBase=(function(){var p="",h="";try{p=(window.location&&window.location.pathname)||"";h=(window.location&&window.location.protocol)||""}catch(e){}if(/\/hardware(\/|$)/.test(p))return "../img/hardware/";return h==="http:"||h==="https:"?"/img/hardware/":"./img/hardware/"})(),
 imgSrc=function(o){return imgBase+String((o&&o.image)||"").split("/").pop()};
 E(function(){
 if(data)return;
